@@ -1,5 +1,7 @@
 # Claude Session Monitor (CSM)
 
+English | [简体中文](./README.zh-CN.md)
+
 A terminal UI (TUI) for monitoring Claude Code sessions, subagents, and tasks in real time.
 
 ## Features
